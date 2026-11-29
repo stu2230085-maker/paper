@@ -1,0 +1,6 @@
+name = "equitable_orientations"
+version = "0.1.0"
+defaultTargets = ["EquitableOrientations"]
+
+[[lean_lib]]
+name = "EquitableOrientations"
